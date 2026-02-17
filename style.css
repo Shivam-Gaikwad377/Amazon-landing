@@ -1,0 +1,412 @@
+*{
+    font-family: arial;
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0px;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    height:60px;
+    background-color: #0f1111;
+    color: white;
+}
+.nav-left{
+    display: flex;
+    align-items: center;
+    height: 60px;
+    width: 259px;
+}
+.nav-logo{
+    height: 60px;
+    width: 114px;
+    margin-left: 11px;
+    padding: 4px 0px 0px;
+}.nav-logo > img{
+    object-fit: contain;
+    height: 55px;
+    width: 114px;
+    margin: 1px;
+    padding: 1px 8px 0px 6px;
+}
+.border{
+    border: 2px solid transparent;
+}
+.location{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 55px;
+    width: 132px;
+    text-align: left;
+}
+.address{
+    height: 50px;
+    width: 130px;
+}
+.small-text{
+    font-size: 12px;
+    margin-left: 17px;
+}
+.bold-text{
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+.border:hover{
+    border: 1px solid white;
+}
+.nav-search{
+    display: flex;
+    align-items: center;
+    width: 871px;
+    height: 60px;
+    justify-content: space-evenly;
+    
+}
+.drop-down{
+    text-align:center;
+    height: 40px;
+    width: 51px;
+    border-top-left-radius: 5%;
+    border-bottom-left-radius: 5%;
+    border: none;
+    background-color: #e6e6e6;
+    
+}
+.search-bar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:40px;
+    width: 100%;
+    border: none;
+    padding: 7px 10px 10px 0px;
+    font-size:1rem;
+    
+}
+.searchicon{
+    height:40px;
+    width: 45px;
+    background-color: #febd68;
+    color: black;
+    cursor: pointer;
+    border-top-right-radius: 5%;
+    border-bottom-right-radius: 5%;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+}
+.nav-right{
+    width: 381px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.country{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 55px;
+    margin-left: 10px;
+    text-align:center;
+    
+}
+.flag{
+    width: 20px;
+    height: 16px;
+}
+.upper{
+    font-size: 12px;
+}
+.lower{
+    font-size: 14px;
+    font-weight: bold;
+}
+.List{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 141px;
+    height: 55px;
+}
+.Orders{
+    display: flex;
+    flex-direction: column;
+    width: 76px;
+    height: 50px;
+    justify-content: center;
+}
+.cart{
+    display:flex;
+    justify-content: center;
+    width: 84px;
+    height: 50px;
+    align-items: center;
+}
+#Cart{
+    font-size: 16px;
+    font-weight: bold;
+}
+.nav-belt{
+    width: 100%;
+    height: 39px;
+    background-color: #232f3e;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0px 0px 0px 11px;
+}
+.Left{
+    width: 58px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.deals{
+    width: 104px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Prime{
+    width: 97px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Buy{
+    width: 83px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Service{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 130.58px;
+    height: 39px;
+}
+.Register{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 71px;
+    height: 39px;
+}
+.Cards{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    width: 83px;
+    height: 39px;
+}
+main{
+    height: 100%;
+    background-color: pink;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+section{
+    height: 70vh;
+    background-image: url("amazon-background.png");
+    background-size: contain;
+    background-position: center;
+
+}
+.hero-section{
+    display: flex;
+    flex-direction: column;
+    gap: 5x;
+    align-items: center;
+
+}
+.Ordercards{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    position:relative;
+    width: 100%;
+    height: 460px;
+    gap: 10px;
+}
+.hero-section{
+    min-height: 100vh;
+    background-color: rgb(249, 210, 217);
+}
+.firstorder{
+    margin-top: -250px;
+}
+.ordercard{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: static;
+    width: 350px;
+    height: 420px;
+    background-color: white;
+    padding: 20px 0px 15px;
+}
+
+.grid{
+    width: 350px;
+    height: 303px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+    margin-top: 5px;
+    padding: 0px 20px;
+}
+.grid  img{
+    height: 115px;
+    width: 100%;
+    object-fit: contain;
+}
+figcaption{
+    font-size: 13px;
+    text-align: left;
+}
+.ordercard > a{
+    display: block;
+    padding-left: 20px;
+    font-size: 13px;
+    margin-top: 25px;
+    
+}
+h2{
+    font-size: 21px;
+    padding-left: 20px;
+}
+#secondcard {
+    width: 310px;
+    height: 303px;
+    display: flex;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.second > a{
+    display: block;
+    padding-left: 20px;
+    font-size: 13px;
+    margin-top: 25px;
+}
+.kitchen{
+    display: grid;
+    width: 350px;
+    height: 303px;
+    grid-template-columns: repeat(3, 1fr);
+    padding-left: 20px;
+    margin-top: 5px;
+    gap: 1px;
+}
+#cooker{
+    grid-column: span 3;
+}
+#cooker img{
+    width: 310px;
+    height: 145px;
+}
+.low img{
+    height: 80px;
+    width: 90px;
+
+}
+.kitchen > figure > figcaption{
+    font-size: 15px;
+}
+.third > a{
+    display: block;
+    font-size: 13px;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+.Fashion{
+    width: 350px;
+    height: 303px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+    margin-top: 5px;
+    padding: 0px 20px;
+}
+.Fashion img{
+    height: 115px;
+    width: 100%;
+    object-fit: contain;
+}
+.fourth > a{
+    display: block;
+    margin-top: 25px;
+    padding-left: 20px;
+    font-size: 13px;
+}
+.Listorder{
+    background-color: white;
+    width: 1435px;
+    height: 281px;
+    padding: 0 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.Listorder h2{
+    padding: 0px 0px 0px 20px;
+    margin-top: 20px;
+    font-size: 21px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    width: 97%;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+    align-self: center;
+    scroll-behavior: smooth;
+    overflow-x: auto;
+}
+ul li{
+    display: flex;
+    height: 210px;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+}
+.thirdorder{
+    margin-top: 20px;
+}
+footer{
+    margin-top : 30px;
+    height: 430px;
+    width: 100%;
+    background-color:#232f3e;
+}
+.foot-belt{
+    width: 100%;
+    height: 49px;
+    background-color: #37475a;
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
